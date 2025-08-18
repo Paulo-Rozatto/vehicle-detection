@@ -1,0 +1,23 @@
+defaults:
+  - detection: fasterrcnn
+  - tracking: sort
+  - colors: default
+  - _self_
+
+video_id: 1
+video_path: "./data/vehicle/Sample_Video_HighQuality.mp4"
+target_width: 720
+target_height: 480
+
+color_estimator: histogram
+detection_threshold: 0.5
+show: True
+
+output:
+  format: csv
+  path: outputs/${now:%Y-%m-%d-%H-%M-%S}/tracks.csv
+
+
+hydra:
+  run:
+    dir: outputs/${now:%Y-%m-%d-%H-%M-%S}/

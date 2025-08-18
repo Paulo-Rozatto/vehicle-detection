@@ -1,0 +1,4 @@
+_target_: trackers.sort_tracker.SortTracker
+max_age: 5
+min_hits: 2
+iou_threshold: 0.3

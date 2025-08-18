@@ -1,0 +1,3 @@
+_target_: detectors.fasterrcnn.FasterRCNNDetector
+backbone: "mobilenet"
+weights: "DEFAULT"
